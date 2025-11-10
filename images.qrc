@@ -1,0 +1,7 @@
+<RCC>
+    <qresource prefix="/Images">
+        <file>smallArm.PNG</file>
+        <file>BigArm.PNG</file>
+        <file>background.PNG</file>
+    </qresource>
+</RCC>
